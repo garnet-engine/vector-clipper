@@ -5,6 +5,8 @@ license: MIT
 description: Optional robust polygon geometry for Garnet paths
 dependencies:
   garnet-vector:
-    path: ../vector
+    github: garnet-engine/vector
+    branch: main
   clipper:
-    path: ../clipper.cr
+    github: garnet-engine/clipper.cr
+    branch: main
