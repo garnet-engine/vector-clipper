@@ -1,0 +1,12 @@
+/lib/
+/.crystal/
+
+/docs/
+/doc/
+/bin/
+/.shards/
+/shard.lock
+/shard.override.yml
+*.dwarf
+*.dSYM/
+**/.DS_Store

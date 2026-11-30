@@ -1,0 +1,10 @@
+name: garnet-vector-clipper
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Optional robust polygon geometry for Garnet paths
+dependencies:
+  garnet-vector:
+    path: ../vector
+  clipper:
+    path: ../clipper.cr
