@@ -17,4 +17,4 @@ recorder.draw(primitive)
 
 `mesh` resolves the fill rule then uses Clipper2 triangulation, returning a generic graphics mesh or nil for empty geometry. `Clipper::Shape` uses it through the existing primitive contract, so colors, gradients, image patterns, scene containers, masks and effects work through the same renderer APIs. No rendering is performed by Clipper2.
 
-Install dependencies with `shards install`; see [clipper build requirements](../clipper.cr/README.md). Run `scripts/check-composition unit` and native backend modes from the workspace for geometry and shared pixel fixtures. macOS GL/GLES, Metal and Vulkan have been exercised; this does not verify other operating systems.
+Install dependencies with `shards install`; see [clipper build requirements](../clipper.cr/README.md). Run `scripts/check-composition unit` and native backend modes from the workspace for geometry and shared pixel fixtures. macOS GL/GLES, Metal and Vulkan have been exercised; the unit specs also run in CI on Linux and on Windows x64, where clipper.cr's postinstall builds Clipper2 with MSVC (run `shards install` from a Developer Command Prompt with GNU make on `PATH`).
